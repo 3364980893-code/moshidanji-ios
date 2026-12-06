@@ -1,108 +1,54 @@
-name: iOS 构建与演示截图
+name: iOS simulator launch check
 
 on:
   push:
-  workflow_dispatch:
+    branches:
+      - 'codex/ios-run-check-*'
 
 permissions:
-  contents: write
+  contents: read
 
 jobs:
-  build:
+  start-app:
     runs-on: macos-15
+    timeout-minutes: 20
     steps:
-      - name: 检出代码
-        uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
 
-      - name: 查看 Xcode 版本
-        run: xcodebuild -version
-
-      - name: 编译（iOS 模拟器）
+      - name: Build the iPhone simulator app
+        shell: bash
         run: |
-          set -o pipefail
+          set -euo pipefail
+          mkdir -p results
+          xcodebuild -version
           xcodebuild \
             -project "墨石弹记.xcodeproj" \
             -scheme "墨石弹记" \
             -destination 'generic/platform=iOS Simulator' \
             -derivedDataPath build \
             CODE_SIGNING_ALLOWED=NO \
-            build 2>&1 | tee build.log
+            build 2>&1 | tee results/build.log
 
-      - name: 启动模拟器并安装应用
+      - name: Launch the app and capture the simulator
+        shell: bash
         run: |
-          UDID=$(xcrun simctl list devices available \
-            | awk '/iPhone/ {match($0, /[0-9A-F]{8}-[0-9A-F]{4}-[0-9A-F]{4}-[0-9A-F]{4}-[0-9A-F]{12}/); print substr($0, RSTART, RLENGTH); exit}')
-          echo "UDID=$UDID" >> "$GITHUB_ENV"
-          echo "模拟器 UDID: $UDID"
-          xcrun simctl boot "$UDID" || true
-          xcrun simctl bootstatus "$UDID"
-          APP=$(find build/Build/Products/Debug-iphonesimulator -maxdepth 1 -name "*.app" | head -1)
-          echo "APP=$APP" >> "$GITHUB_ENV"
-          xcrun simctl install "$UDID" "$APP"
+          set -euo pipefail
+          app="build/Build/Products/Debug-iphonesimulator/墨石弹记.app"
+          test -d "$app"
+          device_id=$(xcrun simctl list devices available --json | python3 -c 'import json,sys; devices=json.load(sys.stdin)["devices"]; print(next(d["udid"] for runtime, group in devices.items() if ".iOS-" in runtime for d in group if d["name"].startswith("iPhone")))')
+          xcrun simctl bootstatus "$device_id" -b
+          xcrun simctl install "$device_id" "$app"
+          xcrun simctl launch "$device_id" com.coursework.moshidanji.s1004246220
+          sleep 3
+          xcrun simctl io "$device_id" screenshot results/launch.png
+          ditto -c -k --keepParent "$app" results/ios-simulator-app.zip
 
-      - name: 截取主菜单 / 选关 / 关于页
-        run: |
-          mkdir -p artifacts
-          BUNDLE=com.coursework.moshidanji.s1004246220
-
-          # 主菜单
-          xcrun simctl terminate "$UDID" "$BUNDLE" || true
-          xcrun simctl launch "$UDID" "$BUNDLE"
-          sleep 8
-          xcrun simctl io "$UDID" screenshot artifacts/menu.png
-
-          # 选关页（DEBUG 演示路由）
-          xcrun simctl terminate "$UDID" "$BUNDLE" || true
-          xcrun simctl launch "$UDID" "$BUNDLE" -demoRoute=levels
-          sleep 6
-          xcrun simctl io "$UDID" screenshot artifacts/level-select.png
-
-          # 文化介绍页（DEBUG 演示路由）
-          xcrun simctl terminate "$UDID" "$BUNDLE" || true
-          xcrun simctl launch "$UDID" "$BUNDLE" -demoRoute=about
-          sleep 6
-          xcrun simctl io "$UDID" screenshot artifacts/about.png
-
-      - name: 录制启动演示视频
-        run: |
-          BUNDLE=com.coursework.moshidanji.s1004246220
-          xcrun simctl io "$UDID" recordVideo --codec=h264 --force artifacts/launch-demo.mp4 &
-          PID=$!
-          xcrun simctl terminate "$UDID" "$BUNDLE" || true
-          sleep 1
-          xcrun simctl launch "$UDID" "$BUNDLE"
-          sleep 12
-          kill -INT "$PID" 2>/dev/null || true
-          wait "$PID" || true
-          sleep 2
-
-      - name: 推送演示产物到 demo 分支（匿名可下载）
-        run: |
-          git config user.name "ci"
-          git config user.email "ci@local"
-          git remote set-url origin "https://x-access-token:${GITHUB_TOKEN}@github.com/3364980893-code/moshidanji-ios.git"
-          git fetch origin demo || true
-          git checkout -B demo
-          git rm -rf . || true
-          cp -r artifacts/* .
-          git add -A
-          git commit -m "演示截图与启动视频 $(date -u +%Y%m%d-%H%M%S)"
-          git push origin demo --force
-
-      - name: 提取编译错误并写入标注（公开可见）
-        if: always()
-        run: |
-          if [ -f build.log ]; then
-            grep -E "error:|fatal|Undefined symbols|ld:|Command.*failed|BUILD FAILED" build.log | head -30 | while read -r line; do
-              echo "::error::${line//$'\n'/ }"
-            done
-          fi
-
-      - name: 上传构建产物与编译日志（无论成败）
+      - name: Save the screenshot, app bundle, and log
         if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: 墨石弹记-构建产物
-          path: |
-            artifacts
-            build.log
+          name: ios-simulator-run
+          path: results
+          retention-days: 7

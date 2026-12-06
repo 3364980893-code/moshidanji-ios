@@ -4,23 +4,9 @@ import SwiftUI
 @MainActor
 struct ContentView: View {
     @Environment(\.scenePhase) private var scenePhase
-    @State private var path: [Route] = ContentView.initialPath
+    @State private var path: [Route] = []
     @State private var progress = ProgressStore()
     @State private var game = GameModel()
-
-    #if DEBUG
-    /// 仅供 CI 截图使用：通过启动参数 -demoRoute=levels/about 直接进入对应页面，Release 包不包含。
-    private static var initialPath: [Route] {
-        guard let arg = ProcessInfo.processInfo.arguments.first(where: { $0.hasPrefix("-demoRoute=") }) else { return [] }
-        switch arg.replacingOccurrences(of: "-demoRoute=", with: "") {
-        case "levels": return [.levels]
-        case "about": return [.about]
-        default: return []
-        }
-    }
-    #else
-    private static var initialPath: [Route] { [] }
-    #endif
 
     /// 导航路径上的四个页面。
     private enum Route: Hashable {
