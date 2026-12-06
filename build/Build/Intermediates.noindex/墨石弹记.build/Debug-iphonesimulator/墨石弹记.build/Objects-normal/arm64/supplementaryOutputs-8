@@ -1,0 +1,30 @@
+"/Users/runner/work/moshidanji-ios/moshidanji-ios/\u58A8\u77F3\u5F39\u8BB0/Views/GameView.swift":
+  swift-dependencies: "/Users/runner/work/moshidanji-ios/moshidanji-ios/build/Build/Intermediates.noindex/\u58A8\u77F3\u5F39\u8BB0.build/Debug-iphonesimulator/\u58A8\u77F3\u5F39\u8BB0.build/Objects-normal/arm64/GameView.swiftdeps"
+  const-values: "/Users/runner/work/moshidanji-ios/moshidanji-ios/build/Build/Intermediates.noindex/\u58A8\u77F3\u5F39\u8BB0.build/Debug-iphonesimulator/\u58A8\u77F3\u5F39\u8BB0.build/Objects-normal/arm64/GameView.swiftconstvalues"
+  diagnostics: "/Users/runner/work/moshidanji-ios/moshidanji-ios/build/Build/Intermediates.noindex/\u58A8\u77F3\u5F39\u8BB0.build/Debug-iphonesimulator/\u58A8\u77F3\u5F39\u8BB0.build/Objects-normal/arm64/GameView.dia"
+  dependencies: "/Users/runner/work/moshidanji-ios/moshidanji-ios/build/Build/Intermediates.noindex/\u58A8\u77F3\u5F39\u8BB0.build/Debug-iphonesimulator/\u58A8\u77F3\u5F39\u8BB0.build/Objects-normal/arm64/GameView.d"
+  object: "/Users/runner/work/moshidanji-ios/moshidanji-ios/build/Build/Intermediates.noindex/\u58A8\u77F3\u5F39\u8BB0.build/Debug-iphonesimulator/\u58A8\u77F3\u5F39\u8BB0.build/Objects-normal/arm64/GameView.o"
+"/Users/runner/work/moshidanji-ios/moshidanji-ios/\u58A8\u77F3\u5F39\u8BB0/Services/ProgressStore.swift":
+  const-values: "/Users/runner/work/moshidanji-ios/moshidanji-ios/build/Build/Intermediates.noindex/\u58A8\u77F3\u5F39\u8BB0.build/Debug-iphonesimulator/\u58A8\u77F3\u5F39\u8BB0.build/Objects-normal/arm64/ProgressStore.swiftconstvalues"
+  dependencies: "/Users/runner/work/moshidanji-ios/moshidanji-ios/build/Build/Intermediates.noindex/\u58A8\u77F3\u5F39\u8BB0.build/Debug-iphonesimulator/\u58A8\u77F3\u5F39\u8BB0.build/Objects-normal/arm64/ProgressStore.d"
+  diagnostics: "/Users/runner/work/moshidanji-ios/moshidanji-ios/build/Build/Intermediates.noindex/\u58A8\u77F3\u5F39\u8BB0.build/Debug-iphonesimulator/\u58A8\u77F3\u5F39\u8BB0.build/Objects-normal/arm64/ProgressStore.dia"
+  object: "/Users/runner/work/moshidanji-ios/moshidanji-ios/build/Build/Intermediates.noindex/\u58A8\u77F3\u5F39\u8BB0.build/Debug-iphonesimulator/\u58A8\u77F3\u5F39\u8BB0.build/Objects-normal/arm64/ProgressStore.o"
+  swift-dependencies: "/Users/runner/work/moshidanji-ios/moshidanji-ios/build/Build/Intermediates.noindex/\u58A8\u77F3\u5F39\u8BB0.build/Debug-iphonesimulator/\u58A8\u77F3\u5F39\u8BB0.build/Objects-normal/arm64/ProgressStore.swiftdeps"
+"/Users/runner/work/moshidanji-ios/moshidanji-ios/\u58A8\u77F3\u5F39\u8BB0/Services/AudioManager.swift":
+  swift-dependencies: "/Users/runner/work/moshidanji-ios/moshidanji-ios/build/Build/Intermediates.noindex/\u58A8\u77F3\u5F39\u8BB0.build/Debug-iphonesimulator/\u58A8\u77F3\u5F39\u8BB0.build/Objects-normal/arm64/AudioManager.swiftdeps"
+  diagnostics: "/Users/runner/work/moshidanji-ios/moshidanji-ios/build/Build/Intermediates.noindex/\u58A8\u77F3\u5F39\u8BB0.build/Debug-iphonesimulator/\u58A8\u77F3\u5F39\u8BB0.build/Objects-normal/arm64/AudioManager.dia"
+  dependencies: "/Users/runner/work/moshidanji-ios/moshidanji-ios/build/Build/Intermediates.noindex/\u58A8\u77F3\u5F39\u8BB0.build/Debug-iphonesimulator/\u58A8\u77F3\u5F39\u8BB0.build/Objects-normal/arm64/AudioManager.d"
+  object: "/Users/runner/work/moshidanji-ios/moshidanji-ios/build/Build/Intermediates.noindex/\u58A8\u77F3\u5F39\u8BB0.build/Debug-iphonesimulator/\u58A8\u77F3\u5F39\u8BB0.build/Objects-normal/arm64/AudioManager.o"
+  const-values: "/Users/runner/work/moshidanji-ios/moshidanji-ios/build/Build/Intermediates.noindex/\u58A8\u77F3\u5F39\u8BB0.build/Debug-iphonesimulator/\u58A8\u77F3\u5F39\u8BB0.build/Objects-normal/arm64/AudioManager.swiftconstvalues"
+"/Users/runner/work/moshidanji-ios/moshidanji-ios/\u58A8\u77F3\u5F39\u8BB0/Views/AboutView.swift":
+  dependencies: "/Users/runner/work/moshidanji-ios/moshidanji-ios/build/Build/Intermediates.noindex/\u58A8\u77F3\u5F39\u8BB0.build/Debug-iphonesimulator/\u58A8\u77F3\u5F39\u8BB0.build/Objects-normal/arm64/AboutView.d"
+  object: "/Users/runner/work/moshidanji-ios/moshidanji-ios/build/Build/Intermediates.noindex/\u58A8\u77F3\u5F39\u8BB0.build/Debug-iphonesimulator/\u58A8\u77F3\u5F39\u8BB0.build/Objects-normal/arm64/AboutView.o"
+  const-values: "/Users/runner/work/moshidanji-ios/moshidanji-ios/build/Build/Intermediates.noindex/\u58A8\u77F3\u5F39\u8BB0.build/Debug-iphonesimulator/\u58A8\u77F3\u5F39\u8BB0.build/Objects-normal/arm64/AboutView.swiftconstvalues"
+  swift-dependencies: "/Users/runner/work/moshidanji-ios/moshidanji-ios/build/Build/Intermediates.noindex/\u58A8\u77F3\u5F39\u8BB0.build/Debug-iphonesimulator/\u58A8\u77F3\u5F39\u8BB0.build/Objects-normal/arm64/AboutView.swiftdeps"
+  diagnostics: "/Users/runner/work/moshidanji-ios/moshidanji-ios/build/Build/Intermediates.noindex/\u58A8\u77F3\u5F39\u8BB0.build/Debug-iphonesimulator/\u58A8\u77F3\u5F39\u8BB0.build/Objects-normal/arm64/AboutView.dia"
+"/Users/runner/work/moshidanji-ios/moshidanji-ios/\u58A8\u77F3\u5F39\u8BB0/Game/PhysicsEngine.swift":
+  const-values: "/Users/runner/work/moshidanji-ios/moshidanji-ios/build/Build/Intermediates.noindex/\u58A8\u77F3\u5F39\u8BB0.build/Debug-iphonesimulator/\u58A8\u77F3\u5F39\u8BB0.build/Objects-normal/arm64/PhysicsEngine.swiftconstvalues"
+  diagnostics: "/Users/runner/work/moshidanji-ios/moshidanji-ios/build/Build/Intermediates.noindex/\u58A8\u77F3\u5F39\u8BB0.build/Debug-iphonesimulator/\u58A8\u77F3\u5F39\u8BB0.build/Objects-normal/arm64/PhysicsEngine.dia"
+  dependencies: "/Users/runner/work/moshidanji-ios/moshidanji-ios/build/Build/Intermediates.noindex/\u58A8\u77F3\u5F39\u8BB0.build/Debug-iphonesimulator/\u58A8\u77F3\u5F39\u8BB0.build/Objects-normal/arm64/PhysicsEngine.d"
+  object: "/Users/runner/work/moshidanji-ios/moshidanji-ios/build/Build/Intermediates.noindex/\u58A8\u77F3\u5F39\u8BB0.build/Debug-iphonesimulator/\u58A8\u77F3\u5F39\u8BB0.build/Objects-normal/arm64/PhysicsEngine.o"
+  swift-dependencies: "/Users/runner/work/moshidanji-ios/moshidanji-ios/build/Build/Intermediates.noindex/\u58A8\u77F3\u5F39\u8BB0.build/Debug-iphonesimulator/\u58A8\u77F3\u5F39\u8BB0.build/Objects-normal/arm64/PhysicsEngine.swiftdeps"

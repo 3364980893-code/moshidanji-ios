@@ -1,7 +1,0 @@
-build/
-build.log
-DerivedData/
-*.xcuserdata/
-*.xcscmblueprint
-*.xccheckout
-.DS_Store

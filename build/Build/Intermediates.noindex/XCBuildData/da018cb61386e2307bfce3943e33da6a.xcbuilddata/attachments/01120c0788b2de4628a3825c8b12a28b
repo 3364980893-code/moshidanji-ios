@@ -1,0 +1,168 @@
+{
+  "" : {
+    "diagnostics" : "/Users/runner/work/moshidanji-ios/moshidanji-ios/build/Build/Intermediates.noindex/墨石弹记.build/Debug-iphonesimulator/墨石弹记.build/Objects-normal/arm64/墨石弹记-master.dia",
+    "emit-module-dependencies" : "/Users/runner/work/moshidanji-ios/moshidanji-ios/build/Build/Intermediates.noindex/墨石弹记.build/Debug-iphonesimulator/墨石弹记.build/Objects-normal/arm64/墨石弹记-master-emit-module.d",
+    "emit-module-diagnostics" : "/Users/runner/work/moshidanji-ios/moshidanji-ios/build/Build/Intermediates.noindex/墨石弹记.build/Debug-iphonesimulator/墨石弹记.build/Objects-normal/arm64/墨石弹记-master-emit-module.dia",
+    "swift-dependencies" : "/Users/runner/work/moshidanji-ios/moshidanji-ios/build/Build/Intermediates.noindex/墨石弹记.build/Debug-iphonesimulator/墨石弹记.build/Objects-normal/arm64/墨石弹记-master.swiftdeps"
+  },
+  "/Users/runner/work/moshidanji-ios/moshidanji-ios/build/Build/Intermediates.noindex/墨石弹记.build/Debug-iphonesimulator/墨石弹记.build/DerivedSources/GeneratedAssetSymbols.swift" : {
+    "const-values" : "/Users/runner/work/moshidanji-ios/moshidanji-ios/build/Build/Intermediates.noindex/墨石弹记.build/Debug-iphonesimulator/墨石弹记.build/Objects-normal/arm64/GeneratedAssetSymbols.swiftconstvalues",
+    "dependencies" : "/Users/runner/work/moshidanji-ios/moshidanji-ios/build/Build/Intermediates.noindex/墨石弹记.build/Debug-iphonesimulator/墨石弹记.build/Objects-normal/arm64/GeneratedAssetSymbols.d",
+    "diagnostics" : "/Users/runner/work/moshidanji-ios/moshidanji-ios/build/Build/Intermediates.noindex/墨石弹记.build/Debug-iphonesimulator/墨石弹记.build/Objects-normal/arm64/GeneratedAssetSymbols.dia",
+    "index-unit-output-path" : "/墨石弹记.build/Debug-iphonesimulator/墨石弹记.build/Objects-normal/arm64/GeneratedAssetSymbols.o",
+    "llvm-bc" : "/Users/runner/work/moshidanji-ios/moshidanji-ios/build/Build/Intermediates.noindex/墨石弹记.build/Debug-iphonesimulator/墨石弹记.build/Objects-normal/arm64/GeneratedAssetSymbols.bc",
+    "object" : "/Users/runner/work/moshidanji-ios/moshidanji-ios/build/Build/Intermediates.noindex/墨石弹记.build/Debug-iphonesimulator/墨石弹记.build/Objects-normal/arm64/GeneratedAssetSymbols.o",
+    "swift-dependencies" : "/Users/runner/work/moshidanji-ios/moshidanji-ios/build/Build/Intermediates.noindex/墨石弹记.build/Debug-iphonesimulator/墨石弹记.build/Objects-normal/arm64/GeneratedAssetSymbols.swiftdeps",
+    "swiftmodule" : "/Users/runner/work/moshidanji-ios/moshidanji-ios/build/Build/Intermediates.noindex/墨石弹记.build/Debug-iphonesimulator/墨石弹记.build/Objects-normal/arm64/GeneratedAssetSymbols~partial.swiftmodule"
+  },
+  "/Users/runner/work/moshidanji-ios/moshidanji-ios/墨石弹记/ContentView.swift" : {
+    "const-values" : "/Users/runner/work/moshidanji-ios/moshidanji-ios/build/Build/Intermediates.noindex/墨石弹记.build/Debug-iphonesimulator/墨石弹记.build/Objects-normal/arm64/ContentView.swiftconstvalues",
+    "dependencies" : "/Users/runner/work/moshidanji-ios/moshidanji-ios/build/Build/Intermediates.noindex/墨石弹记.build/Debug-iphonesimulator/墨石弹记.build/Objects-normal/arm64/ContentView.d",
+    "diagnostics" : "/Users/runner/work/moshidanji-ios/moshidanji-ios/build/Build/Intermediates.noindex/墨石弹记.build/Debug-iphonesimulator/墨石弹记.build/Objects-normal/arm64/ContentView.dia",
+    "index-unit-output-path" : "/墨石弹记.build/Debug-iphonesimulator/墨石弹记.build/Objects-normal/arm64/ContentView.o",
+    "llvm-bc" : "/Users/runner/work/moshidanji-ios/moshidanji-ios/build/Build/Intermediates.noindex/墨石弹记.build/Debug-iphonesimulator/墨石弹记.build/Objects-normal/arm64/ContentView.bc",
+    "object" : "/Users/runner/work/moshidanji-ios/moshidanji-ios/build/Build/Intermediates.noindex/墨石弹记.build/Debug-iphonesimulator/墨石弹记.build/Objects-normal/arm64/ContentView.o",
+    "swift-dependencies" : "/Users/runner/work/moshidanji-ios/moshidanji-ios/build/Build/Intermediates.noindex/墨石弹记.build/Debug-iphonesimulator/墨石弹记.build/Objects-normal/arm64/ContentView.swiftdeps",
+    "swiftmodule" : "/Users/runner/work/moshidanji-ios/moshidanji-ios/build/Build/Intermediates.noindex/墨石弹记.build/Debug-iphonesimulator/墨石弹记.build/Objects-normal/arm64/ContentView~partial.swiftmodule"
+  },
+  "/Users/runner/work/moshidanji-ios/moshidanji-ios/墨石弹记/Game/GameConfig.swift" : {
+    "const-values" : "/Users/runner/work/moshidanji-ios/moshidanji-ios/build/Build/Intermediates.noindex/墨石弹记.build/Debug-iphonesimulator/墨石弹记.build/Objects-normal/arm64/GameConfig.swiftconstvalues",
+    "dependencies" : "/Users/runner/work/moshidanji-ios/moshidanji-ios/build/Build/Intermediates.noindex/墨石弹记.build/Debug-iphonesimulator/墨石弹记.build/Objects-normal/arm64/GameConfig.d",
+    "diagnostics" : "/Users/runner/work/moshidanji-ios/moshidanji-ios/build/Build/Intermediates.noindex/墨石弹记.build/Debug-iphonesimulator/墨石弹记.build/Objects-normal/arm64/GameConfig.dia",
+    "index-unit-output-path" : "/墨石弹记.build/Debug-iphonesimulator/墨石弹记.build/Objects-normal/arm64/GameConfig.o",
+    "llvm-bc" : "/Users/runner/work/moshidanji-ios/moshidanji-ios/build/Build/Intermediates.noindex/墨石弹记.build/Debug-iphonesimulator/墨石弹记.build/Objects-normal/arm64/GameConfig.bc",
+    "object" : "/Users/runner/work/moshidanji-ios/moshidanji-ios/build/Build/Intermediates.noindex/墨石弹记.build/Debug-iphonesimulator/墨石弹记.build/Objects-normal/arm64/GameConfig.o",
+    "swift-dependencies" : "/Users/runner/work/moshidanji-ios/moshidanji-ios/build/Build/Intermediates.noindex/墨石弹记.build/Debug-iphonesimulator/墨石弹记.build/Objects-normal/arm64/GameConfig.swiftdeps",
+    "swiftmodule" : "/Users/runner/work/moshidanji-ios/moshidanji-ios/build/Build/Intermediates.noindex/墨石弹记.build/Debug-iphonesimulator/墨石弹记.build/Objects-normal/arm64/GameConfig~partial.swiftmodule"
+  },
+  "/Users/runner/work/moshidanji-ios/moshidanji-ios/墨石弹记/Game/GameModel.swift" : {
+    "const-values" : "/Users/runner/work/moshidanji-ios/moshidanji-ios/build/Build/Intermediates.noindex/墨石弹记.build/Debug-iphonesimulator/墨石弹记.build/Objects-normal/arm64/GameModel.swiftconstvalues",
+    "dependencies" : "/Users/runner/work/moshidanji-ios/moshidanji-ios/build/Build/Intermediates.noindex/墨石弹记.build/Debug-iphonesimulator/墨石弹记.build/Objects-normal/arm64/GameModel.d",
+    "diagnostics" : "/Users/runner/work/moshidanji-ios/moshidanji-ios/build/Build/Intermediates.noindex/墨石弹记.build/Debug-iphonesimulator/墨石弹记.build/Objects-normal/arm64/GameModel.dia",
+    "index-unit-output-path" : "/墨石弹记.build/Debug-iphonesimulator/墨石弹记.build/Objects-normal/arm64/GameModel.o",
+    "llvm-bc" : "/Users/runner/work/moshidanji-ios/moshidanji-ios/build/Build/Intermediates.noindex/墨石弹记.build/Debug-iphonesimulator/墨石弹记.build/Objects-normal/arm64/GameModel.bc",
+    "object" : "/Users/runner/work/moshidanji-ios/moshidanji-ios/build/Build/Intermediates.noindex/墨石弹记.build/Debug-iphonesimulator/墨石弹记.build/Objects-normal/arm64/GameModel.o",
+    "swift-dependencies" : "/Users/runner/work/moshidanji-ios/moshidanji-ios/build/Build/Intermediates.noindex/墨石弹记.build/Debug-iphonesimulator/墨石弹记.build/Objects-normal/arm64/GameModel.swiftdeps",
+    "swiftmodule" : "/Users/runner/work/moshidanji-ios/moshidanji-ios/build/Build/Intermediates.noindex/墨石弹记.build/Debug-iphonesimulator/墨石弹记.build/Objects-normal/arm64/GameModel~partial.swiftmodule"
+  },
+  "/Users/runner/work/moshidanji-ios/moshidanji-ios/墨石弹记/Game/GameRenderView.swift" : {
+    "const-values" : "/Users/runner/work/moshidanji-ios/moshidanji-ios/build/Build/Intermediates.noindex/墨石弹记.build/Debug-iphonesimulator/墨石弹记.build/Objects-normal/arm64/GameRenderView.swiftconstvalues",
+    "dependencies" : "/Users/runner/work/moshidanji-ios/moshidanji-ios/build/Build/Intermediates.noindex/墨石弹记.build/Debug-iphonesimulator/墨石弹记.build/Objects-normal/arm64/GameRenderView.d",
+    "diagnostics" : "/Users/runner/work/moshidanji-ios/moshidanji-ios/build/Build/Intermediates.noindex/墨石弹记.build/Debug-iphonesimulator/墨石弹记.build/Objects-normal/arm64/GameRenderView.dia",
+    "index-unit-output-path" : "/墨石弹记.build/Debug-iphonesimulator/墨石弹记.build/Objects-normal/arm64/GameRenderView.o",
+    "llvm-bc" : "/Users/runner/work/moshidanji-ios/moshidanji-ios/build/Build/Intermediates.noindex/墨石弹记.build/Debug-iphonesimulator/墨石弹记.build/Objects-normal/arm64/GameRenderView.bc",
+    "object" : "/Users/runner/work/moshidanji-ios/moshidanji-ios/build/Build/Intermediates.noindex/墨石弹记.build/Debug-iphonesimulator/墨石弹记.build/Objects-normal/arm64/GameRenderView.o",
+    "swift-dependencies" : "/Users/runner/work/moshidanji-ios/moshidanji-ios/build/Build/Intermediates.noindex/墨石弹记.build/Debug-iphonesimulator/墨石弹记.build/Objects-normal/arm64/GameRenderView.swiftdeps",
+    "swiftmodule" : "/Users/runner/work/moshidanji-ios/moshidanji-ios/build/Build/Intermediates.noindex/墨石弹记.build/Debug-iphonesimulator/墨石弹记.build/Objects-normal/arm64/GameRenderView~partial.swiftmodule"
+  },
+  "/Users/runner/work/moshidanji-ios/moshidanji-ios/墨石弹记/Game/PhysicsEngine.swift" : {
+    "const-values" : "/Users/runner/work/moshidanji-ios/moshidanji-ios/build/Build/Intermediates.noindex/墨石弹记.build/Debug-iphonesimulator/墨石弹记.build/Objects-normal/arm64/PhysicsEngine.swiftconstvalues",
+    "dependencies" : "/Users/runner/work/moshidanji-ios/moshidanji-ios/build/Build/Intermediates.noindex/墨石弹记.build/Debug-iphonesimulator/墨石弹记.build/Objects-normal/arm64/PhysicsEngine.d",
+    "diagnostics" : "/Users/runner/work/moshidanji-ios/moshidanji-ios/build/Build/Intermediates.noindex/墨石弹记.build/Debug-iphonesimulator/墨石弹记.build/Objects-normal/arm64/PhysicsEngine.dia",
+    "index-unit-output-path" : "/墨石弹记.build/Debug-iphonesimulator/墨石弹记.build/Objects-normal/arm64/PhysicsEngine.o",
+    "llvm-bc" : "/Users/runner/work/moshidanji-ios/moshidanji-ios/build/Build/Intermediates.noindex/墨石弹记.build/Debug-iphonesimulator/墨石弹记.build/Objects-normal/arm64/PhysicsEngine.bc",
+    "object" : "/Users/runner/work/moshidanji-ios/moshidanji-ios/build/Build/Intermediates.noindex/墨石弹记.build/Debug-iphonesimulator/墨石弹记.build/Objects-normal/arm64/PhysicsEngine.o",
+    "swift-dependencies" : "/Users/runner/work/moshidanji-ios/moshidanji-ios/build/Build/Intermediates.noindex/墨石弹记.build/Debug-iphonesimulator/墨石弹记.build/Objects-normal/arm64/PhysicsEngine.swiftdeps",
+    "swiftmodule" : "/Users/runner/work/moshidanji-ios/moshidanji-ios/build/Build/Intermediates.noindex/墨石弹记.build/Debug-iphonesimulator/墨石弹记.build/Objects-normal/arm64/PhysicsEngine~partial.swiftmodule"
+  },
+  "/Users/runner/work/moshidanji-ios/moshidanji-ios/墨石弹记/ProjectInfo.swift" : {
+    "const-values" : "/Users/runner/work/moshidanji-ios/moshidanji-ios/build/Build/Intermediates.noindex/墨石弹记.build/Debug-iphonesimulator/墨石弹记.build/Objects-normal/arm64/ProjectInfo.swiftconstvalues",
+    "dependencies" : "/Users/runner/work/moshidanji-ios/moshidanji-ios/build/Build/Intermediates.noindex/墨石弹记.build/Debug-iphonesimulator/墨石弹记.build/Objects-normal/arm64/ProjectInfo.d",
+    "diagnostics" : "/Users/runner/work/moshidanji-ios/moshidanji-ios/build/Build/Intermediates.noindex/墨石弹记.build/Debug-iphonesimulator/墨石弹记.build/Objects-normal/arm64/ProjectInfo.dia",
+    "index-unit-output-path" : "/墨石弹记.build/Debug-iphonesimulator/墨石弹记.build/Objects-normal/arm64/ProjectInfo.o",
+    "llvm-bc" : "/Users/runner/work/moshidanji-ios/moshidanji-ios/build/Build/Intermediates.noindex/墨石弹记.build/Debug-iphonesimulator/墨石弹记.build/Objects-normal/arm64/ProjectInfo.bc",
+    "object" : "/Users/runner/work/moshidanji-ios/moshidanji-ios/build/Build/Intermediates.noindex/墨石弹记.build/Debug-iphonesimulator/墨石弹记.build/Objects-normal/arm64/ProjectInfo.o",
+    "swift-dependencies" : "/Users/runner/work/moshidanji-ios/moshidanji-ios/build/Build/Intermediates.noindex/墨石弹记.build/Debug-iphonesimulator/墨石弹记.build/Objects-normal/arm64/ProjectInfo.swiftdeps",
+    "swiftmodule" : "/Users/runner/work/moshidanji-ios/moshidanji-ios/build/Build/Intermediates.noindex/墨石弹记.build/Debug-iphonesimulator/墨石弹记.build/Objects-normal/arm64/ProjectInfo~partial.swiftmodule"
+  },
+  "/Users/runner/work/moshidanji-ios/moshidanji-ios/墨石弹记/Services/AudioManager.swift" : {
+    "const-values" : "/Users/runner/work/moshidanji-ios/moshidanji-ios/build/Build/Intermediates.noindex/墨石弹记.build/Debug-iphonesimulator/墨石弹记.build/Objects-normal/arm64/AudioManager.swiftconstvalues",
+    "dependencies" : "/Users/runner/work/moshidanji-ios/moshidanji-ios/build/Build/Intermediates.noindex/墨石弹记.build/Debug-iphonesimulator/墨石弹记.build/Objects-normal/arm64/AudioManager.d",
+    "diagnostics" : "/Users/runner/work/moshidanji-ios/moshidanji-ios/build/Build/Intermediates.noindex/墨石弹记.build/Debug-iphonesimulator/墨石弹记.build/Objects-normal/arm64/AudioManager.dia",
+    "index-unit-output-path" : "/墨石弹记.build/Debug-iphonesimulator/墨石弹记.build/Objects-normal/arm64/AudioManager.o",
+    "llvm-bc" : "/Users/runner/work/moshidanji-ios/moshidanji-ios/build/Build/Intermediates.noindex/墨石弹记.build/Debug-iphonesimulator/墨石弹记.build/Objects-normal/arm64/AudioManager.bc",
+    "object" : "/Users/runner/work/moshidanji-ios/moshidanji-ios/build/Build/Intermediates.noindex/墨石弹记.build/Debug-iphonesimulator/墨石弹记.build/Objects-normal/arm64/AudioManager.o",
+    "swift-dependencies" : "/Users/runner/work/moshidanji-ios/moshidanji-ios/build/Build/Intermediates.noindex/墨石弹记.build/Debug-iphonesimulator/墨石弹记.build/Objects-normal/arm64/AudioManager.swiftdeps",
+    "swiftmodule" : "/Users/runner/work/moshidanji-ios/moshidanji-ios/build/Build/Intermediates.noindex/墨石弹记.build/Debug-iphonesimulator/墨石弹记.build/Objects-normal/arm64/AudioManager~partial.swiftmodule"
+  },
+  "/Users/runner/work/moshidanji-ios/moshidanji-ios/墨石弹记/Services/ProgressStore.swift" : {
+    "const-values" : "/Users/runner/work/moshidanji-ios/moshidanji-ios/build/Build/Intermediates.noindex/墨石弹记.build/Debug-iphonesimulator/墨石弹记.build/Objects-normal/arm64/ProgressStore.swiftconstvalues",
+    "dependencies" : "/Users/runner/work/moshidanji-ios/moshidanji-ios/build/Build/Intermediates.noindex/墨石弹记.build/Debug-iphonesimulator/墨石弹记.build/Objects-normal/arm64/ProgressStore.d",
+    "diagnostics" : "/Users/runner/work/moshidanji-ios/moshidanji-ios/build/Build/Intermediates.noindex/墨石弹记.build/Debug-iphonesimulator/墨石弹记.build/Objects-normal/arm64/ProgressStore.dia",
+    "index-unit-output-path" : "/墨石弹记.build/Debug-iphonesimulator/墨石弹记.build/Objects-normal/arm64/ProgressStore.o",
+    "llvm-bc" : "/Users/runner/work/moshidanji-ios/moshidanji-ios/build/Build/Intermediates.noindex/墨石弹记.build/Debug-iphonesimulator/墨石弹记.build/Objects-normal/arm64/ProgressStore.bc",
+    "object" : "/Users/runner/work/moshidanji-ios/moshidanji-ios/build/Build/Intermediates.noindex/墨石弹记.build/Debug-iphonesimulator/墨石弹记.build/Objects-normal/arm64/ProgressStore.o",
+    "swift-dependencies" : "/Users/runner/work/moshidanji-ios/moshidanji-ios/build/Build/Intermediates.noindex/墨石弹记.build/Debug-iphonesimulator/墨石弹记.build/Objects-normal/arm64/ProgressStore.swiftdeps",
+    "swiftmodule" : "/Users/runner/work/moshidanji-ios/moshidanji-ios/build/Build/Intermediates.noindex/墨石弹记.build/Debug-iphonesimulator/墨石弹记.build/Objects-normal/arm64/ProgressStore~partial.swiftmodule"
+  },
+  "/Users/runner/work/moshidanji-ios/moshidanji-ios/墨石弹记/Views/AboutView.swift" : {
+    "const-values" : "/Users/runner/work/moshidanji-ios/moshidanji-ios/build/Build/Intermediates.noindex/墨石弹记.build/Debug-iphonesimulator/墨石弹记.build/Objects-normal/arm64/AboutView.swiftconstvalues",
+    "dependencies" : "/Users/runner/work/moshidanji-ios/moshidanji-ios/build/Build/Intermediates.noindex/墨石弹记.build/Debug-iphonesimulator/墨石弹记.build/Objects-normal/arm64/AboutView.d",
+    "diagnostics" : "/Users/runner/work/moshidanji-ios/moshidanji-ios/build/Build/Intermediates.noindex/墨石弹记.build/Debug-iphonesimulator/墨石弹记.build/Objects-normal/arm64/AboutView.dia",
+    "index-unit-output-path" : "/墨石弹记.build/Debug-iphonesimulator/墨石弹记.build/Objects-normal/arm64/AboutView.o",
+    "llvm-bc" : "/Users/runner/work/moshidanji-ios/moshidanji-ios/build/Build/Intermediates.noindex/墨石弹记.build/Debug-iphonesimulator/墨石弹记.build/Objects-normal/arm64/AboutView.bc",
+    "object" : "/Users/runner/work/moshidanji-ios/moshidanji-ios/build/Build/Intermediates.noindex/墨石弹记.build/Debug-iphonesimulator/墨石弹记.build/Objects-normal/arm64/AboutView.o",
+    "swift-dependencies" : "/Users/runner/work/moshidanji-ios/moshidanji-ios/build/Build/Intermediates.noindex/墨石弹记.build/Debug-iphonesimulator/墨石弹记.build/Objects-normal/arm64/AboutView.swiftdeps",
+    "swiftmodule" : "/Users/runner/work/moshidanji-ios/moshidanji-ios/build/Build/Intermediates.noindex/墨石弹记.build/Debug-iphonesimulator/墨石弹记.build/Objects-normal/arm64/AboutView~partial.swiftmodule"
+  },
+  "/Users/runner/work/moshidanji-ios/moshidanji-ios/墨石弹记/Views/GameView.swift" : {
+    "const-values" : "/Users/runner/work/moshidanji-ios/moshidanji-ios/build/Build/Intermediates.noindex/墨石弹记.build/Debug-iphonesimulator/墨石弹记.build/Objects-normal/arm64/GameView.swiftconstvalues",
+    "dependencies" : "/Users/runner/work/moshidanji-ios/moshidanji-ios/build/Build/Intermediates.noindex/墨石弹记.build/Debug-iphonesimulator/墨石弹记.build/Objects-normal/arm64/GameView.d",
+    "diagnostics" : "/Users/runner/work/moshidanji-ios/moshidanji-ios/build/Build/Intermediates.noindex/墨石弹记.build/Debug-iphonesimulator/墨石弹记.build/Objects-normal/arm64/GameView.dia",
+    "index-unit-output-path" : "/墨石弹记.build/Debug-iphonesimulator/墨石弹记.build/Objects-normal/arm64/GameView.o",
+    "llvm-bc" : "/Users/runner/work/moshidanji-ios/moshidanji-ios/build/Build/Intermediates.noindex/墨石弹记.build/Debug-iphonesimulator/墨石弹记.build/Objects-normal/arm64/GameView.bc",
+    "object" : "/Users/runner/work/moshidanji-ios/moshidanji-ios/build/Build/Intermediates.noindex/墨石弹记.build/Debug-iphonesimulator/墨石弹记.build/Objects-normal/arm64/GameView.o",
+    "swift-dependencies" : "/Users/runner/work/moshidanji-ios/moshidanji-ios/build/Build/Intermediates.noindex/墨石弹记.build/Debug-iphonesimulator/墨石弹记.build/Objects-normal/arm64/GameView.swiftdeps",
+    "swiftmodule" : "/Users/runner/work/moshidanji-ios/moshidanji-ios/build/Build/Intermediates.noindex/墨石弹记.build/Debug-iphonesimulator/墨石弹记.build/Objects-normal/arm64/GameView~partial.swiftmodule"
+  },
+  "/Users/runner/work/moshidanji-ios/moshidanji-ios/墨石弹记/Views/InkTheme.swift" : {
+    "const-values" : "/Users/runner/work/moshidanji-ios/moshidanji-ios/build/Build/Intermediates.noindex/墨石弹记.build/Debug-iphonesimulator/墨石弹记.build/Objects-normal/arm64/InkTheme.swiftconstvalues",
+    "dependencies" : "/Users/runner/work/moshidanji-ios/moshidanji-ios/build/Build/Intermediates.noindex/墨石弹记.build/Debug-iphonesimulator/墨石弹记.build/Objects-normal/arm64/InkTheme.d",
+    "diagnostics" : "/Users/runner/work/moshidanji-ios/moshidanji-ios/build/Build/Intermediates.noindex/墨石弹记.build/Debug-iphonesimulator/墨石弹记.build/Objects-normal/arm64/InkTheme.dia",
+    "index-unit-output-path" : "/墨石弹记.build/Debug-iphonesimulator/墨石弹记.build/Objects-normal/arm64/InkTheme.o",
+    "llvm-bc" : "/Users/runner/work/moshidanji-ios/moshidanji-ios/build/Build/Intermediates.noindex/墨石弹记.build/Debug-iphonesimulator/墨石弹记.build/Objects-normal/arm64/InkTheme.bc",
+    "object" : "/Users/runner/work/moshidanji-ios/moshidanji-ios/build/Build/Intermediates.noindex/墨石弹记.build/Debug-iphonesimulator/墨石弹记.build/Objects-normal/arm64/InkTheme.o",
+    "swift-dependencies" : "/Users/runner/work/moshidanji-ios/moshidanji-ios/build/Build/Intermediates.noindex/墨石弹记.build/Debug-iphonesimulator/墨石弹记.build/Objects-normal/arm64/InkTheme.swiftdeps",
+    "swiftmodule" : "/Users/runner/work/moshidanji-ios/moshidanji-ios/build/Build/Intermediates.noindex/墨石弹记.build/Debug-iphonesimulator/墨石弹记.build/Objects-normal/arm64/InkTheme~partial.swiftmodule"
+  },
+  "/Users/runner/work/moshidanji-ios/moshidanji-ios/墨石弹记/Views/LevelSelectView.swift" : {
+    "const-values" : "/Users/runner/work/moshidanji-ios/moshidanji-ios/build/Build/Intermediates.noindex/墨石弹记.build/Debug-iphonesimulator/墨石弹记.build/Objects-normal/arm64/LevelSelectView.swiftconstvalues",
+    "dependencies" : "/Users/runner/work/moshidanji-ios/moshidanji-ios/build/Build/Intermediates.noindex/墨石弹记.build/Debug-iphonesimulator/墨石弹记.build/Objects-normal/arm64/LevelSelectView.d",
+    "diagnostics" : "/Users/runner/work/moshidanji-ios/moshidanji-ios/build/Build/Intermediates.noindex/墨石弹记.build/Debug-iphonesimulator/墨石弹记.build/Objects-normal/arm64/LevelSelectView.dia",
+    "index-unit-output-path" : "/墨石弹记.build/Debug-iphonesimulator/墨石弹记.build/Objects-normal/arm64/LevelSelectView.o",
+    "llvm-bc" : "/Users/runner/work/moshidanji-ios/moshidanji-ios/build/Build/Intermediates.noindex/墨石弹记.build/Debug-iphonesimulator/墨石弹记.build/Objects-normal/arm64/LevelSelectView.bc",
+    "object" : "/Users/runner/work/moshidanji-ios/moshidanji-ios/build/Build/Intermediates.noindex/墨石弹记.build/Debug-iphonesimulator/墨石弹记.build/Objects-normal/arm64/LevelSelectView.o",
+    "swift-dependencies" : "/Users/runner/work/moshidanji-ios/moshidanji-ios/build/Build/Intermediates.noindex/墨石弹记.build/Debug-iphonesimulator/墨石弹记.build/Objects-normal/arm64/LevelSelectView.swiftdeps",
+    "swiftmodule" : "/Users/runner/work/moshidanji-ios/moshidanji-ios/build/Build/Intermediates.noindex/墨石弹记.build/Debug-iphonesimulator/墨石弹记.build/Objects-normal/arm64/LevelSelectView~partial.swiftmodule"
+  },
+  "/Users/runner/work/moshidanji-ios/moshidanji-ios/墨石弹记/Views/MenuView.swift" : {
+    "const-values" : "/Users/runner/work/moshidanji-ios/moshidanji-ios/build/Build/Intermediates.noindex/墨石弹记.build/Debug-iphonesimulator/墨石弹记.build/Objects-normal/arm64/MenuView.swiftconstvalues",
+    "dependencies" : "/Users/runner/work/moshidanji-ios/moshidanji-ios/build/Build/Intermediates.noindex/墨石弹记.build/Debug-iphonesimulator/墨石弹记.build/Objects-normal/arm64/MenuView.d",
+    "diagnostics" : "/Users/runner/work/moshidanji-ios/moshidanji-ios/build/Build/Intermediates.noindex/墨石弹记.build/Debug-iphonesimulator/墨石弹记.build/Objects-normal/arm64/MenuView.dia",
+    "index-unit-output-path" : "/墨石弹记.build/Debug-iphonesimulator/墨石弹记.build/Objects-normal/arm64/MenuView.o",
+    "llvm-bc" : "/Users/runner/work/moshidanji-ios/moshidanji-ios/build/Build/Intermediates.noindex/墨石弹记.build/Debug-iphonesimulator/墨石弹记.build/Objects-normal/arm64/MenuView.bc",
+    "object" : "/Users/runner/work/moshidanji-ios/moshidanji-ios/build/Build/Intermediates.noindex/墨石弹记.build/Debug-iphonesimulator/墨石弹记.build/Objects-normal/arm64/MenuView.o",
+    "swift-dependencies" : "/Users/runner/work/moshidanji-ios/moshidanji-ios/build/Build/Intermediates.noindex/墨石弹记.build/Debug-iphonesimulator/墨石弹记.build/Objects-normal/arm64/MenuView.swiftdeps",
+    "swiftmodule" : "/Users/runner/work/moshidanji-ios/moshidanji-ios/build/Build/Intermediates.noindex/墨石弹记.build/Debug-iphonesimulator/墨石弹记.build/Objects-normal/arm64/MenuView~partial.swiftmodule"
+  },
+  "/Users/runner/work/moshidanji-ios/moshidanji-ios/墨石弹记/Views/ResultView.swift" : {
+    "const-values" : "/Users/runner/work/moshidanji-ios/moshidanji-ios/build/Build/Intermediates.noindex/墨石弹记.build/Debug-iphonesimulator/墨石弹记.build/Objects-normal/arm64/ResultView.swiftconstvalues",
+    "dependencies" : "/Users/runner/work/moshidanji-ios/moshidanji-ios/build/Build/Intermediates.noindex/墨石弹记.build/Debug-iphonesimulator/墨石弹记.build/Objects-normal/arm64/ResultView.d",
+    "diagnostics" : "/Users/runner/work/moshidanji-ios/moshidanji-ios/build/Build/Intermediates.noindex/墨石弹记.build/Debug-iphonesimulator/墨石弹记.build/Objects-normal/arm64/ResultView.dia",
+    "index-unit-output-path" : "/墨石弹记.build/Debug-iphonesimulator/墨石弹记.build/Objects-normal/arm64/ResultView.o",
+    "llvm-bc" : "/Users/runner/work/moshidanji-ios/moshidanji-ios/build/Build/Intermediates.noindex/墨石弹记.build/Debug-iphonesimulator/墨石弹记.build/Objects-normal/arm64/ResultView.bc",
+    "object" : "/Users/runner/work/moshidanji-ios/moshidanji-ios/build/Build/Intermediates.noindex/墨石弹记.build/Debug-iphonesimulator/墨石弹记.build/Objects-normal/arm64/ResultView.o",
+    "swift-dependencies" : "/Users/runner/work/moshidanji-ios/moshidanji-ios/build/Build/Intermediates.noindex/墨石弹记.build/Debug-iphonesimulator/墨石弹记.build/Objects-normal/arm64/ResultView.swiftdeps",
+    "swiftmodule" : "/Users/runner/work/moshidanji-ios/moshidanji-ios/build/Build/Intermediates.noindex/墨石弹记.build/Debug-iphonesimulator/墨石弹记.build/Objects-normal/arm64/ResultView~partial.swiftmodule"
+  },
+  "/Users/runner/work/moshidanji-ios/moshidanji-ios/墨石弹记/墨石弹记App.swift" : {
+    "const-values" : "/Users/runner/work/moshidanji-ios/moshidanji-ios/build/Build/Intermediates.noindex/墨石弹记.build/Debug-iphonesimulator/墨石弹记.build/Objects-normal/arm64/墨石弹记App.swiftconstvalues",
+    "dependencies" : "/Users/runner/work/moshidanji-ios/moshidanji-ios/build/Build/Intermediates.noindex/墨石弹记.build/Debug-iphonesimulator/墨石弹记.build/Objects-normal/arm64/墨石弹记App.d",
+    "diagnostics" : "/Users/runner/work/moshidanji-ios/moshidanji-ios/build/Build/Intermediates.noindex/墨石弹记.build/Debug-iphonesimulator/墨石弹记.build/Objects-normal/arm64/墨石弹记App.dia",
+    "index-unit-output-path" : "/墨石弹记.build/Debug-iphonesimulator/墨石弹记.build/Objects-normal/arm64/墨石弹记App.o",
+    "llvm-bc" : "/Users/runner/work/moshidanji-ios/moshidanji-ios/build/Build/Intermediates.noindex/墨石弹记.build/Debug-iphonesimulator/墨石弹记.build/Objects-normal/arm64/墨石弹记App.bc",
+    "object" : "/Users/runner/work/moshidanji-ios/moshidanji-ios/build/Build/Intermediates.noindex/墨石弹记.build/Debug-iphonesimulator/墨石弹记.build/Objects-normal/arm64/墨石弹记App.o",
+    "swift-dependencies" : "/Users/runner/work/moshidanji-ios/moshidanji-ios/build/Build/Intermediates.noindex/墨石弹记.build/Debug-iphonesimulator/墨石弹记.build/Objects-normal/arm64/墨石弹记App.swiftdeps",
+    "swiftmodule" : "/Users/runner/work/moshidanji-ios/moshidanji-ios/build/Build/Intermediates.noindex/墨石弹记.build/Debug-iphonesimulator/墨石弹记.build/Objects-normal/arm64/墨石弹记App~partial.swiftmodule"
+  }
+}
