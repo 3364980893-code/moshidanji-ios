@@ -72,8 +72,9 @@ jobs:
           sleep 1
           xcrun simctl launch "$UDID" "$BUNDLE"
           sleep 12
-          kill "$PID"
-          sleep 1
+          kill -TERM "$PID" 2>/dev/null || true
+          wait "$PID" || true
+          sleep 2
 
       - name: 推送演示产物到 demo 分支（匿名可下载）
         run: |
