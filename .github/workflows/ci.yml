@@ -4,6 +4,9 @@ on:
   push:
   workflow_dispatch:
 
+permissions:
+  contents: write
+
 jobs:
   build:
     runs-on: macos-15
@@ -71,6 +74,19 @@ jobs:
           sleep 12
           kill "$PID"
           sleep 1
+
+      - name: 推送演示产物到 demo 分支（匿名可下载）
+        run: |
+          git config user.name "ci"
+          git config user.email "ci@local"
+          git remote set-url origin "https://x-access-token:${GITHUB_TOKEN}@github.com/3364980893-code/moshidanji-ios.git"
+          git fetch origin demo || true
+          git checkout -B demo
+          git rm -rf . || true
+          cp -r artifacts/* .
+          git add -A
+          git commit -m "演示截图与启动视频 $(date -u +%Y%m%d-%H%M%S)"
+          git push origin demo --force
 
       - name: 提取编译错误并写入标注（公开可见）
         if: always()

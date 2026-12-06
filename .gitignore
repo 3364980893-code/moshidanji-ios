@@ -1,4 +1,5 @@
 build/
+build.log
 DerivedData/
 *.xcuserdata/
 *.xcscmblueprint
