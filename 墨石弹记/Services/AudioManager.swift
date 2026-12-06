@@ -99,34 +99,37 @@ private enum InkSynthesis {
         return wave(duration: duration) { time, noise in
             let attack = min(1, time * 420)
             let endFade = min(1, (duration - time) * 40)
-            let signal: Double
-            switch cue {
-            case .launch:
-                let pop = sin(2 * .pi * (300 * time - 360 * time * time))
-                signal = (0.45 * pop + 0.18 * noise) * exp(-17 * time)
-            case .pot:
-                let ringing = sin(2 * .pi * 573 * time) + 0.45 * sin(2 * .pi * 941 * time)
-                signal = 0.31 * ringing * exp(-14 * time) + 0.43 * noise * exp(-23 * time)
-            case .kite:
-                let flutter = pow(sin(2 * .pi * 15 * time), 2)
-                signal = 0.51 * noise * (0.42 + flutter) * exp(-12 * time)
-            case .crack:
-                signal = (0.29 * noise + 0.21 * sin(2 * .pi * 704 * time)) * exp(-22 * time)
-            case .wood:
-                signal = (0.47 * sin(2 * .pi * 208 * time) + 0.24 * noise) * exp(-20 * time)
-            case .land:
-                signal = 0.43 * sin(2 * .pi * 116 * time) * exp(-25 * time)
-            case .combo:
-                signal = chime(659, time) + chime(880, time - 0.09)
-            case .clear:
-                signal = chime(392, time) + chime(440, time - 0.13)
-                    + chime(523, time - 0.27) + chime(784, time - 0.40)
-            case .failed:
-                signal = chime(392, time) + chime(329.63, time - 0.15) + chime(261.63, time - 0.31)
-            case .tap:
-                signal = 0.29 * sin(2 * .pi * 580 * time) * exp(-41 * time)
-            }
-            return attack * endFade * signal
+            return attack * endFade * signal(for: cue, time: time, noise: noise)
+        }
+    }
+
+    /// 各事件对应的瞬时波形信号；单独成函数，避免闭包表达式过长导致类型检查超时。
+    private static func signal(for cue: AudioCue, time: Double, noise: Double) -> Double {
+        switch cue {
+        case .launch:
+            let pop = sin(2 * Double.pi * (300 * time - 360 * time * time))
+            return (0.45 * pop + 0.18 * noise) * exp(-17 * time)
+        case .pot:
+            let ringing = sin(2 * Double.pi * 573 * time) + 0.45 * sin(2 * Double.pi * 941 * time)
+            return 0.31 * ringing * exp(-14 * time) + 0.43 * noise * exp(-23 * time)
+        case .kite:
+            let flutter = pow(sin(2 * Double.pi * 15 * time), 2)
+            return 0.51 * noise * (0.42 + flutter) * exp(-12 * time)
+        case .crack:
+            return (0.29 * noise + 0.21 * sin(2 * Double.pi * 704 * time)) * exp(-22 * time)
+        case .wood:
+            return (0.47 * sin(2 * Double.pi * 208 * time) + 0.24 * noise) * exp(-20 * time)
+        case .land:
+            return 0.43 * sin(2 * Double.pi * 116 * time) * exp(-25 * time)
+        case .combo:
+            return chime(659, time) + chime(880, time - 0.09)
+        case .clear:
+            return chime(392, time) + chime(440, time - 0.13)
+                + chime(523, time - 0.27) + chime(784, time - 0.40)
+        case .failed:
+            return chime(392, time) + chime(329.63, time - 0.15) + chime(261.63, time - 0.31)
+        case .tap:
+            return 0.29 * sin(2 * Double.pi * 580 * time) * exp(-41 * time)
         }
     }
 
