@@ -7,7 +7,7 @@
 本仓库用于在 GitHub Actions 的云端 macOS 模拟器上完成编译验证，并自动截取主菜单、选关、文化介绍三张界面图，录制一段启动演示视频。
 
 - 工作流文件：`.github/workflows/ci.yml`
-- 运行环境：`macos-14`（macOS Sonoma，预装 Xcode 16.2 / 15.4）
+- 运行环境：`macos-15`（macOS Sequoia，预装 Xcode 16.4 / 26）
 - 构建命令：
 
 ```sh
