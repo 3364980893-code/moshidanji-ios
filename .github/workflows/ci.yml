@@ -72,7 +72,8 @@ jobs:
           kill "$PID"
           sleep 1
 
-      - name: 上传构建产物与截图
+      - name: 上传构建产物与编译日志（无论成败）
+        if: always()
         uses: actions/upload-artifact@v4
         with:
           name: 墨石弹记-构建产物
